@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Inkspire - Discover stories, ideas and perspectives that inspire."
+    />
+    <title>Inkspire | Stories Worth Reading</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <header class="header">
+      <nav class="navbar">
+        <a href="#" class="logo" id="homeLogo"> ink<span>spire.</span> </a>
+
+        <div class="nav-links" id="navLinks">
+          <a href="#home">Home</a>
+          <a href="#featured">Featured</a>
+          <a href="#articles">Explore</a>
+          <a href="#categories">Categories</a>
+        </div>
+
+        <div class="nav-actions">
+          <button
+            class="theme-toggle"
+            id="themeToggle"
+            aria-label="Toggle theme"
+          >
+            ☾
+          </button>
+          <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+            ☰
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Homepage -->
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <span class="eyebrow">THE WORLD OF IDEAS</span>
+          <h1>Stories that<br />make you <span>think.</span></h1>
+          <p>
+            Discover fresh perspectives, explore new ideas, and find inspiration
+            in every story.
+          </p>
+          <a href="#articles" class="primary-btn">Explore Articles ↗</a>
+        </div>
+
+        <div class="hero-visual">
+          <img
+            src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=900"
+            alt="Creative writing desk with notebook"
+          />
+          <div class="hero-note">
+            <span>✦</span>
+            Ideas begin here.
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Article -->
+      <section class="featured-section section" id="featured">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">EDITOR'S PICK</span>
+            <h2>Featured Story</h2>
+          </div>
+          <span class="section-number">01 / FEATURED</span>
+        </div>
+
+        <div id="featuredPost" class="featured-post"></div>
+      </section>
+
+      <!-- Categories -->
+      <section class="categories-section section" id="categories">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">FIND YOUR INTEREST</span>
+            <h2>Explore Topics</h2>
+          </div>
+        </div>
+
+        <div class="category-list" id="categoryList">
+          <button class="category-btn active" data-category="All">
+            All Stories
+          </button>
+          <button class="category-btn" data-category="Technology">
+            Technology
+          </button>
+          <button class="category-btn" data-category="Lifestyle">
+            Lifestyle
+          </button>
+          <button class="category-btn" data-category="Travel">Travel</button>
+          <button class="category-btn" data-category="Creativity">
+            Creativity
+          </button>
+        </div>
+      </section>
+
+      <!-- Articles -->
+      <section class="articles-section section" id="articles">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">THE LATEST STORIES</span>
+            <h2>Explore Articles<span class="heading-dot">.</span></h2>
+          </div>
+          <span class="section-number">02 / DISCOVER</span>
+        </div>
+
+        <div class="search-bar">
+          <span>⌕</span>
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="Search articles, topics or keywords..."
+            aria-label="Search articles"
+          />
+          <button id="clearSearch">Clear</button>
+        </div>
+
+        <div class="active-filter" id="activeFilter"></div>
+
+        <div class="blog-grid" id="blogGrid"></div>
+
+        <p class="no-results hidden" id="noResults">
+          No stories found. Try another search!
+        </p>
+
+        <div class="load-more-wrapper">
+          <button class="load-more-btn" id="loadMoreBtn">
+            Load More Stories ↓
+          </button>
+        </div>
+      </section>
+
+      <!-- Newsletter -->
+      <section class="newsletter section">
+        <div>
+          <span class="eyebrow">STAY INSPIRED</span>
+          <h2>Good stories.<br />Delivered to you.</h2>
+          <p>Discover fresh ideas and inspiring reads.</p>
+        </div>
+
+        <form id="newsletterForm" class="newsletter-form">
+          <input
+            type="email"
+            id="newsletterEmail"
+            placeholder="Enter your email address"
+            required
+          />
+          <button type="submit">Subscribe ↗</button>
+        </form>
+      </section>
+
+      <!-- Article Detail View -->
+      <section id="articleDetail" class="article-detail hidden">
+        <button id="backToArticles" class="back-btn">← Back to stories</button>
+
+        <div id="detailContent"></div>
+
+        <div class="social-share">
+          <h3>Share this story</h3>
+          <button id="shareBtn">Share Article ↗</button>
+          <button id="copyLinkBtn">Copy Link</button>
+        </div>
+
+        <section class="comments-section">
+          <h3>Join the Conversation</h3>
+          <form id="commentForm">
+            <input
+              type="text"
+              id="commentName"
+              placeholder="Your name"
+              required
+            />
+            <textarea
+              id="commentText"
+              placeholder="Write your comment..."
+              required
+            ></textarea>
+            <button type="submit" class="primary-btn">Post Comment</button>
+          </form>
+
+          <div id="commentsList"></div>
+        </section>
+
+        <section class="related-section">
+          <h3>You May Also Like</h3>
+          <div id="relatedPosts" class="blog-grid"></div>
+        </section>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-main">
+        <div>
+          <a href="#" class="logo footer-logo">ink<span>spire.</span></a>
+          <p>Ideas, perspectives and stories<br />for curious minds.</p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <a href="#home">Home</a>
+          <a href="#featured">Featured</a>
+          <a href="#articles">Articles</a>
+        </div>
+
+        <div class="footer-links">
+          <h4>Discover</h4>
+          <a href="#categories">Categories</a>
+          <a href="#articles">Latest Stories</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Inkspire. All rights reserved.</p>
+        <p>Made for curious minds. ✦</p>
+      </div>
+    </footer>
+  </body>
+</html>
