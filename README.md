@@ -34,3 +34,41 @@ TaskFlow provides a clean and user-friendly interface with task management and p
 - Handling user interactions and events.
 - Using Local Storage for data persistence.
 - Building responsive web applications.
+
+
+---
+
+# CODSOFT TASK 3 – Expense Tracker Application
+
+## PennyPilot – Smart Personal Finance Manager
+
+PennyPilot is a responsive personal expense tracking application designed to help users manage their income and expenses efficiently. It provides financial summaries, transaction management, and visual insights through an interactive dashboard.
+
+## Features
+
+- **Add Transactions:** Add income and expense records.
+- **Edit Transactions:** Update existing transaction details.
+- **Delete Transactions:** Remove unwanted transactions.
+- **Transaction History:** View transactions with dates and categories.
+- **Financial Summary:** Automatically calculate total income, expenses, and balance.
+- **Category Filtering:** Filter transactions based on categories.
+- **Search Transactions:** Find transactions easily.
+- **Analytics Chart:** Visualize income and expenses.
+- **Local Storage:** Save transaction data in the browser.
+- **Responsive Design:** User-friendly interface for different screen sizes.
+
+## How to Run
+
+1. Open the ExpenseTracker folder.
+2. Open `index.html` in your web browser.
+3. Add income and expense transactions.
+4. Explore your financial summary and transaction history.
+
+## Learning Outcomes
+
+- JavaScript DOM manipulation.
+- Managing financial data using arrays and objects.
+- Implementing CRUD operations.
+- Using Local Storage.
+- Creating charts using Chart.js.
+- Developing responsive web applications.
