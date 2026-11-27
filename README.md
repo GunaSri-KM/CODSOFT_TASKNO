@@ -38,7 +38,7 @@ TaskFlow provides a clean and user-friendly interface with task management and p
 
 ---
 
-# CODSOFT TASK 3 – Expense Tracker Application
+# CODSOFT TASK – Expense Tracker Application
 
 ## PennyPilot – Smart Personal Finance Manager
 
@@ -76,7 +76,7 @@ PennyPilot is a responsive personal expense tracking application designed to hel
 
 ---
 
-# CODSOFT TASK 4 – Blog Website
+# CODSOFT TASK – Blog Website
 
 ## Inkspire – Stories Worth Reading
 
